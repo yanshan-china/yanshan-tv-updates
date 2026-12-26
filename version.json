@@ -1,19 +1,18 @@
 {
-  "versionCode": 12,
-  "versionName": "1.9.0",
+  "versionCode": 13,
+  "versionName": "1.9.1",
   "apkUrls": [
-    "https://yanshan-china.github.io/yanshan-tv-updates/YanshanTV-1.9.0-debug.apk",
-    "https://fnos.tailf2c78e.ts.net/YanshanTV-1.9.0-debug.apk",
-    "https://github.com/yanshan-china/yanshan-tv-updates/releases/download/v1.9.0/YanshanTV-1.9.0-debug.apk"
+    "https://yanshan-china.github.io/yanshan-tv-updates/YanshanTV-1.9.1-debug.apk",
+    "https://fnos.tailf2c78e.ts.net/YanshanTV-1.9.1-debug.apk",
+    "https://github.com/yanshan-china/yanshan-tv-updates/releases/download/v1.9.1/YanshanTV-1.9.1-debug.apk"
   ],
-  "sha256": "65ab70097f7e905c0e9355d5131ff4e996533ed1d25d5c06cbe6970ea0dafed0",
+  "sha256": "92d7afe5f45f8ba36ecf1d748a4458dacb6e384e87206e3bff75473efa4d8d6b",
   "force": false,
   "minSupportedVersion": 0,
   "changelog": [
-    "应用内版本升级",
-    "GitHub Pages 主下载源",
-    "飞牛 Funnel 备用下载源",
-    "GitHub Releases 第三备用源",
-    "自动校验安装包 SHA-256"
+    "正常播放隐藏片名，操作时显示",
+    "菜单增加音轨、声道、画质、倍速和画面比例",
+    "三路下载源自动切换",
+    "GitHub Pages 与飞牛双源升级"
   ]
 }
