@@ -1,18 +1,18 @@
 {
-  "versionCode": 13,
-  "versionName": "1.9.1",
+  "versionCode": 14,
+  "versionName": "1.9.2",
   "apkUrls": [
-    "https://yanshan-china.github.io/yanshan-tv-updates/YanshanTV-1.9.1-debug.apk",
-    "https://fnos.tailf2c78e.ts.net/YanshanTV-1.9.1-debug.apk",
-    "https://github.com/yanshan-china/yanshan-tv-updates/releases/download/v1.9.1/YanshanTV-1.9.1-debug.apk"
+    "https://yanshan-china.github.io/yanshan-tv-updates/YanshanTV-1.9.2-debug.apk",
+    "https://fnos.tailf2c78e.ts.net/YanshanTV-1.9.2-debug.apk",
+    "https://github.com/yanshan-china/yanshan-tv-updates/releases/download/v1.9.2/YanshanTV-1.9.2-debug.apk"
   ],
-  "sha256": "92d7afe5f45f8ba36ecf1d748a4458dacb6e384e87206e3bff75473efa4d8d6b",
+  "sha256": "80e65a39de87d096f9540d6b345110e84aa969a593afd6166d3d636e8da23fe3",
   "force": false,
   "minSupportedVersion": 0,
   "changelog": [
-    "正常播放隐藏片名，操作时显示",
-    "菜单增加音轨、声道、画质、倍速和画面比例",
-    "三路下载源自动切换",
-    "GitHub Pages 与飞牛双源升级"
+    "详情页线路匿名化",
+    "新增个人中心",
+    "手动检查并下载升级",
+    "三下载源自动切换"
   ]
 }
