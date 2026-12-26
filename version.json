@@ -1,18 +1,17 @@
 {
-  "versionCode": 15,
-  "versionName": "1.9.3",
+  "versionCode": 16,
+  "versionName": "1.9.4",
   "apkUrls": [
-    "https://yanshan-china.github.io/yanshan-tv-updates/YanshanTV-1.9.3-debug.apk",
-    "https://fnos.tailf2c78e.ts.net/YanshanTV-1.9.3-debug.apk",
-    "https://github.com/yanshan-china/yanshan-tv-updates/releases/download/v1.9.3/YanshanTV-1.9.3-debug.apk"
+    "https://yanshan-china.github.io/yanshan-tv-updates/YanshanTV-1.9.4-debug.apk",
+    "https://fnos.tailf2c78e.ts.net/YanshanTV-1.9.4-debug.apk",
+    "https://github.com/yanshan-china/yanshan-tv-updates/releases/download/v1.9.4/YanshanTV-1.9.4-debug.apk"
   ],
-  "sha256": "abf7d298c200a8c5bed13f95b7a7bb266c34601aa556510d7556d642d9a0da40",
+  "sha256": "9673dc203fb78d16bdfa631edc167f85b8869ddd4ad59f576cb69b7d39438428",
   "force": false,
   "minSupportedVersion": 0,
   "changelog": [
-    "个人中心改为右上角齿轮入口",
-    "首页恢复八张分类卡片",
-    "版本升级检查",
+    "进入分类自动聚焦第一张影片",
+    "筛选结果自动定位",
     "三路下载源自动切换"
   ]
 }
