@@ -1,0 +1,17 @@
+{
+  "versionCode": 12,
+  "versionName": "1.9.0",
+  "apkUrls": [
+    "https://github.com/yanshan-china/yanshan-tv-updates/releases/download/v1.9.0/YanshanTV-1.9.0-debug.apk",
+    "https://fnos.tailf2c78e.ts.net/YanshanTV-1.9.0-debug.apk"
+  ],
+  "sha256": "65ab70097f7e905c0e9355d5131ff4e996533ed1d25d5c06cbe6970ea0dafed0",
+  "force": false,
+  "minSupportedVersion": 0,
+  "changelog": [
+    "应用内版本升级",
+    "GitHub Releases 主下载源",
+    "飞牛 Funnel 备用下载源",
+    "自动校验安装包 SHA-256"
+  ]
+}
