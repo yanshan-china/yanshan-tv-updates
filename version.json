@@ -1,20 +1,18 @@
 {
-  "versionCode": 17,
-  "versionName": "1.9.5",
+  "versionCode": 18,
+  "versionName": "1.9.6",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/yanshan-china/yanshan-tv-updates@v1.9.5/YanshanTV-1.9.5.apk",
-    "https://fnos.tailf2c78e.ts.net/YanshanTV-1.9.5.apk",
-    "https://yanshan-china.github.io/yanshan-tv-updates/YanshanTV-1.9.5.apk",
-    "https://cdn.jsdelivr.net/gh/yanshan-china/yanshan-tv-updates@v1.9.5/YanshanTV-1.9.5.apk",
-    "https://github.com/yanshan-china/yanshan-tv-updates/releases/download/v1.9.5/YanshanTV-1.9.5.apk"
+    "https://gcore.jsdelivr.net/gh/yanshan-china/yanshan-tv-updates@v1.9.6/YanshanTV-1.9.6.apk",
+    "https://fnos.tailf2c78e.ts.net/YanshanTV-1.9.6.apk",
+    "https://yanshan-china.github.io/yanshan-tv-updates/YanshanTV-1.9.6.apk",
+    "https://cdn.jsdelivr.net/gh/yanshan-china/yanshan-tv-updates@v1.9.6/YanshanTV-1.9.6.apk",
+    "https://github.com/yanshan-china/yanshan-tv-updates/releases/download/v1.9.6/YanshanTV-1.9.6.apk"
   ],
-  "sha256": "35d94db36aeefd6216f93c5fe12afa1376dd737c4425abc646117bd6ce2929a3",
+  "sha256": "d6e548897fb8dff56c1819c4dc3e9c11e08476eb1964cfcab679d5138890b53b",
   "force": false,
   "minSupportedVersion": 0,
   "changelog": [
-    "安装包精简为正式文件，名称移除 debug",
-    "体积由 12.2 MB 降至约 4.1 MB",
-    "新增高速 CDN 下载源与四线程分段下载",
-    "版本清单并行检查，避免单个线路延迟"
+    "修复播放操作提示消失后片名不自动隐藏的问题",
+    "暂停时继续显示片名，恢复播放和快进后按时自动隐藏"
   ]
 }
