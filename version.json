@@ -1,18 +1,18 @@
 {
-  "versionCode": 18,
-  "versionName": "1.9.6",
+  "versionCode": 20,
+  "versionName": "1.9.8",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/yanshan-china/yanshan-tv-updates@v1.9.6/YanshanTV-1.9.6.apk",
-    "https://fnos.tailf2c78e.ts.net/YanshanTV-1.9.6.apk",
-    "https://yanshan-china.github.io/yanshan-tv-updates/YanshanTV-1.9.6.apk",
-    "https://cdn.jsdelivr.net/gh/yanshan-china/yanshan-tv-updates@v1.9.6/YanshanTV-1.9.6.apk",
-    "https://github.com/yanshan-china/yanshan-tv-updates/releases/download/v1.9.6/YanshanTV-1.9.6.apk"
+    "https://gcore.jsdelivr.net/gh/yanshan-china/yanshan-tv-updates@v1.9.8/YanshanTV-1.9.8.apk",
+    "https://fnos.tailf2c78e.ts.net/YanshanTV-1.9.8.apk",
+    "https://yanshan-china.github.io/yanshan-tv-updates/YanshanTV-1.9.8.apk",
+    "https://cdn.jsdelivr.net/gh/yanshan-china/yanshan-tv-updates@v1.9.8/YanshanTV-1.9.8.apk",
+    "https://github.com/yanshan-china/yanshan-tv-updates/releases/download/v1.9.8/YanshanTV-1.9.8.apk"
   ],
-  "sha256": "d6e548897fb8dff56c1819c4dc3e9c11e08476eb1964cfcab679d5138890b53b",
+  "sha256": "6b8a87a8ae7afd9e3c66a92d3274b341c10d6a94b44f16b51cc250ccf7893d1b",
   "force": false,
   "minSupportedVersion": 0,
   "changelog": [
-    "修复播放操作提示消失后片名不自动隐藏的问题",
-    "暂停时继续显示片名，恢复播放和快进后按时自动隐藏"
+    "兼容 Android 5.1 电视，修复启动闪退",
+    "替换旧系统不兼容的颜色与主题属性"
   ]
 }
