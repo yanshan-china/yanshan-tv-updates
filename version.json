@@ -1,18 +1,19 @@
 {
-  "versionCode": 20,
-  "versionName": "1.9.8",
+  "versionCode": 21,
+  "versionName": "1.9.9",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/yanshan-china/yanshan-tv-updates@v1.9.8/YanshanTV-1.9.8.apk",
-    "https://fnos.tailf2c78e.ts.net/YanshanTV-1.9.8.apk",
-    "https://yanshan-china.github.io/yanshan-tv-updates/YanshanTV-1.9.8.apk",
-    "https://cdn.jsdelivr.net/gh/yanshan-china/yanshan-tv-updates@v1.9.8/YanshanTV-1.9.8.apk",
-    "https://github.com/yanshan-china/yanshan-tv-updates/releases/download/v1.9.8/YanshanTV-1.9.8.apk"
+    "https://gcore.jsdelivr.net/gh/yanshan-china/yanshan-tv-updates@v1.9.9/YanshanTV-1.9.9.apk",
+    "https://fnos.tailf2c78e.ts.net/YanshanTV-1.9.9.apk",
+    "https://yanshan-china.github.io/yanshan-tv-updates/YanshanTV-1.9.9.apk",
+    "https://cdn.jsdelivr.net/gh/yanshan-china/yanshan-tv-updates@v1.9.9/YanshanTV-1.9.9.apk",
+    "https://github.com/yanshan-china/yanshan-tv-updates/releases/download/v1.9.9/YanshanTV-1.9.9.apk"
   ],
-  "sha256": "6b8a87a8ae7afd9e3c66a92d3274b341c10d6a94b44f16b51cc250ccf7893d1b",
+  "sha256": "24ebd3553621aefcdf880ca2f7679bc8984a4fc01fe8bf2b00e5d50255cbb22f",
   "force": false,
   "minSupportedVersion": 0,
   "changelog": [
-    "兼容 Android 5.1 电视，修复启动闪退",
-    "替换旧系统不兼容的颜色与主题属性"
+    "兼容 Android 5.1，解决电视系统库冲突",
+    "修复视频列表空白和无法加载影片的问题",
+    "内置新版根证书并统一图片、片源、播放与更新网络请求"
   ]
 }
